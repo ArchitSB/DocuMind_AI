@@ -18,7 +18,7 @@ const llm = new ChatGoogleGenerativeAI({
 export async function chat(userMessage, conversationHistory = []) {
   console.log(`\n[AGENT] User: ${userMessage}`);
 
-  // STEP 1: Embed the user's question
+  // STEP 1: Embed the user's question0
   const queryVector = await embedQuery(userMessage);
   console.log(`[AGENT] Query embedded, searching ChromaDB...`);
 
